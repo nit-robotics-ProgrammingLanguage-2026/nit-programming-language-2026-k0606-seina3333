@@ -22,8 +22,6 @@ int main(void)
     for (t = 0.1; y =ylimit; t += 0.1){
         v = g * t;
         y = g * t * t / 2.0;
-        if (y >= ylimit){
-         double;
         }
     }
     printf("%.3f\n", v);
