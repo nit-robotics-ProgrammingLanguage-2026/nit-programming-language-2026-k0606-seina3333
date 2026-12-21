@@ -19,7 +19,7 @@ int main(void)
         printf("0.000\n");
         return 0;
     }
-    for (t = 0.1; y =ylimit; t += 0.1){
+    for (t = 0.1; y < ylimit; t += 0.1){
         v = g * t;
         y = g * t * t / 2.0;
         }
