@@ -23,7 +23,6 @@ int main(void)
         v = g * t;
         y = g * t * t / 2.0;
         }
-    }
     printf("%.3f\n", v);
     return 0;
 }
